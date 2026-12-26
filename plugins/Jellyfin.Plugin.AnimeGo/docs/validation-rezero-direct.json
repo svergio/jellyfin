@@ -1,0 +1,26 @@
+﻿{
+  "anime": "https://animego.me/anime/re-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+  "results": [
+    {
+      "episode": "42788",
+      "cvh_direct": true,
+      "aniboom_direct": true,
+      "kodik_direct": false,
+      "options": 13
+    },
+    {
+      "episode": "42789",
+      "cvh_direct": true,
+      "aniboom_direct": true,
+      "kodik_direct": false,
+      "options": 13
+    },
+    {
+      "episode": "42790",
+      "cvh_direct": false,
+      "aniboom_direct": true,
+      "kodik_direct": false,
+      "options": 10
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "results": [
+    {
+      "url": "https://animego.me/anime/mech-i-zhezl-vistorii-2-3288",
+      "status": 200,
+      "final_url": "https://animego.me/anime/mech-i-zhezl-vistorii-2-3288",
+      "title": "Меч и жезл Вистории (Сериал, 2 сезон) смотреть онлайн — Аниме",
+      "anime_links": [
+        "https://img.cdngos.com/anime/69/69b578851a9c3516118370",
+        "https://animego.me/anime/mech-i-zhezl-vistorii-2-3288",
+        "https://animego.me/anime/status/ongoing",
+        "https://animego.me/anime/season/2026",
+        "https://animego.me/anime/season/2025",
+        "https://animego.me/anime/random",
+        "https://animego.me/anime/genre/action",
+        "https://animego.me/anime/genre/fantasy",
+        "https://animego.me/anime/genre/shounen",
+        "https://animego.me/anime/genre/school",
+        "https://animego.me/anime/season/2026/spring",
+        "https://animego.me/anime/studio/12-actas",
+        "https://animego.me/anime/studio/482-bandai-namco-pictures",
+        "https://animego.me/anime/dubbing/anidub",
+        "https://animego.me/anime/dubbing/shiza-project",
+        "https://animego.me/anime/dubbing/studio-band",
+        "https://animego.me/anime/dubbing/animevost",
+        "https://animego.me/anime/dubbing/anistar",
+        "https://animego.me/anime/dubbing/jam-club",
+        "https://animego.me/anime/dubbing/subtitles"
+      ],
+      "episode_links": [],
+      "iframe_links": [
+        "#player"
+      ],
+      "m3u8_links": [],
+      "mp4_links": [],
+      "json_hints": [],
+      "anime_id": "3288",
+      "player_endpoint": "https://animego.me/player/3288",
+      "player_status": 200,
+      "player_has_default_data": false,
+      "schedule_episode_ids": [
+        "42482",
+        "42481",
+        "42480",
+        "42479"
+      ],
+      "player_video_probe": [
+        {
+          "episode_id": "42482",
+          "url": "https://animego.me/player/videos/42482",
+          "status": 200
+        },
+        {
+          "episode_id": "42481",
+          "url": "https://animego.me/player/videos/42481",
+          "status": 200
+        },
+        {
+          "episode_id": "42480",
+          "url": "https://animego.me/player/videos/42480",
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

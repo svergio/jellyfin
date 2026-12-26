@@ -1,0 +1,11 @@
+bin/
+obj/
+.env
+*.user
+*.suo
+*.dll
+*.pdb
+*.bak
+__pycache__/
+*.pyc
+Jellyfin.Plugin.AnimeGo/docs/sample-kodik-app-player.js

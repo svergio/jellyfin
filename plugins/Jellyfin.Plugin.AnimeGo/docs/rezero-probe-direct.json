@@ -1,0 +1,207 @@
+{
+  "results": [
+    {
+      "url": "https://animego.me/anime/re-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+      "status": 200,
+      "final_url": "https://animego.me/anime/re-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+      "title": "Re:Zero. Жизнь в альтернативном мире с нуля (Сериал, 4 сезон) смотреть онлайн — Аниме",
+      "anime_links": [
+        "https://img.cdngos.com/anime/69/69ac809616440394945957",
+        "https://animego.me/anime/re-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+        "https://animego.me/anime/status/ongoing",
+        "https://animego.me/anime/season/2026",
+        "https://animego.me/anime/season/2025",
+        "https://animego.me/anime/random",
+        "https://animego.me/anime/genre/drama",
+        "https://animego.me/anime/genre/fantasy",
+        "https://animego.me/anime/genre/suspense",
+        "https://animego.me/anime/genre/isekai",
+        "https://animego.me/anime/genre/psychological",
+        "https://animego.me/anime/genre/time-travel",
+        "https://animego.me/anime/season/2026/spring",
+        "https://animego.me/anime/studio/467-white-fox",
+        "https://animego.me/anime/dubbing/anidub",
+        "https://animego.me/anime/dubbing/anilibria",
+        "https://animego.me/anime/dubbing/animaunt",
+        "https://animego.me/anime/dubbing/animevost",
+        "https://animego.me/anime/dubbing/subtitles",
+        "https://animego.me/anime/dubbing/dream-cast"
+      ],
+      "episode_links": [],
+      "iframe_links": [
+        "#player"
+      ],
+      "m3u8_links": [],
+      "mp4_links": [],
+      "json_hints": [],
+      "anime_id": "3279",
+      "player_endpoint": "https://animego.me/player/3279",
+      "player_status": 200,
+      "player_has_default_data": false,
+      "schedule_episode_ids": [
+        "42791",
+        "42790",
+        "42789",
+        "42788"
+      ],
+      "player_video_probe": [
+        {
+          "episode_id": "42791",
+          "url": "https://animego.me/player/videos/42791",
+          "status": 200
+        },
+        {
+          "episode_id": "42790",
+          "url": "https://animego.me/player/videos/42790",
+          "status": 200
+        },
+        {
+          "episode_id": "42789",
+          "url": "https://animego.me/player/videos/42789",
+          "status": 200
+        }
+      ],
+      "provider_links": [
+        {
+          "episode_id": "42790",
+          "player": "https://animego.me/cdn-iframe/61316/Dream Cast/4/10",
+          "provider": "CVH",
+          "translation": "Dream Cast"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://aniboom.one/embed/38kMR9yqEO4?episode=10&translation=30&parent=https%3A%2F%2Fanimego.me%2Fanime%2Fre-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+          "provider": "AniBoom",
+          "translation": "Dream Cast"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://kodikplayer.com/seria/1609648/2f05e8883782482f90ea69ef08d5d683/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "Dream Cast"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://kodikplayer.com/seria/1609153/9e0f016500eb41a7aae571b998fd0cc3/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniMaunt"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://aniboom.one/embed/38kMR9yqEO4?episode=10&translation=46&parent=https%3A%2F%2Fanimego.me%2Fanime%2Fre-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+          "provider": "AniBoom",
+          "translation": "AniStar & DEEP"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://kodikplayer.com/seria/1608989/93cbb5e3a2852b14bc6de410ec6641d0/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniStar & DEEP"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://kodikplayer.com/seria/1609115/736d5c5d64f23ebf4ac0b87e549d517b/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AnimeVost"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://kodikplayer.com/seria/1608991/0cf4b1efa2085e2adab4e5d6416bee36/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "Субтитры"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://aniboom.one/embed/38kMR9yqEO4?episode=10&translation=2&parent=https%3A%2F%2Fanimego.me%2Fanime%2Fre-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+          "provider": "AniBoom",
+          "translation": "AniLibria"
+        },
+        {
+          "episode_id": "42790",
+          "player": "https://kodikplayer.com/seria/1608990/17c0b535f63de21bfecb822f625c18d8/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniLibria"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://animego.me/cdn-iframe/61316/Dream Cast/4/9",
+          "provider": "CVH",
+          "translation": "Dream Cast"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://aniboom.one/embed/38kMR9yqEO4?episode=9&translation=30&parent=https%3A%2F%2Fanimego.me%2Fanime%2Fre-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+          "provider": "AniBoom",
+          "translation": "Dream Cast"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606843/a3e23bdbcc0b61391f1a72ae13937968/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "Dream Cast"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606611/e707e5f769c7bdb922f0788b31a28aca/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniDUB"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606437/75f0450f52e9f245d6025d509c0fc506/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniMaunt"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://aniboom.one/embed/38kMR9yqEO4?episode=9&translation=46&parent=https%3A%2F%2Fanimego.me%2Fanime%2Fre-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+          "provider": "AniBoom",
+          "translation": "AniStar & DEEP"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606293/d1aec2561d07082734ec1a9aea893eb7/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniStar & DEEP"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://animego.me/cdn-iframe/61316/AnimeVost/4/9",
+          "provider": "CVH",
+          "translation": "AnimeVost"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606324/dcc34bd9060092da4f0e6a9bc29d79da/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AnimeVost"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606292/428fcfa720474b94097fdda8ec1ce2bc/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "Субтитры"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://animego.me/cdn-iframe/61316/AniLibria/4/9",
+          "provider": "CVH",
+          "translation": "AniLibria"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://aniboom.one/embed/38kMR9yqEO4?episode=9&translation=2&parent=https%3A%2F%2Fanimego.me%2Fanime%2Fre-zhizn-v-al-ternativnom-mire-s-nulya-4-3279",
+          "provider": "AniBoom",
+          "translation": "AniLibria"
+        },
+        {
+          "episode_id": "42789",
+          "player": "https://kodikplayer.com/seria/1606294/1996c74b70a67fc51eea5ba259b1632b/720p?translations=false&min_age=18%2B",
+          "provider": "Kodik",
+          "translation": "AniLibria"
+        }
+      ],
+      "direct_manifest_candidates": []
+    }
+  ]
+}

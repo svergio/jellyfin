@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>AnimeGo Channel</title>
+</head>
+<body>
+    <div id="AnimeGoConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-checkbox">
+        <div data-role="content">
+            <div class="content-primary">
+                <form id="AnimeGoConfigForm">
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="BaseUrl">Base URL</label>
+                        <input id="BaseUrl" name="BaseUrl" type="text" is="emby-input" />
+                        <div class="fieldDescription">AnimeGo root URL (default: https://animego.me)</div>
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="PreferredDubbing">Preferred dubbing</label>
+                        <input id="PreferredDubbing" name="PreferredDubbing" type="text" is="emby-input" />
+                        <div class="fieldDescription">Exact dubbing label to prioritize. Leave empty for default order.</div>
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="UserAgent">User-Agent</label>
+                        <input id="UserAgent" name="UserAgent" type="text" is="emby-input" />
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="CacheTtlMinutes">Cache TTL (minutes)</label>
+                        <input id="CacheTtlMinutes" name="CacheTtlMinutes" type="number" min="1" is="emby-input" />
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="StreamCacheTtlMinutes">Stream cache TTL (minutes)</label>
+                        <input id="StreamCacheTtlMinutes" name="StreamCacheTtlMinutes" type="number" min="1" is="emby-input" />
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="ResolverTimeoutSec">Resolver timeout (seconds)</label>
+                        <input id="ResolverTimeoutSec" name="ResolverTimeoutSec" type="number" min="5" is="emby-input" />
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="RetryCount">Retry count</label>
+                        <input id="RetryCount" name="RetryCount" type="number" min="0" max="5" is="emby-input" />
+                    </div>
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="PreferredProviders">Provider order</label>
+                        <input id="PreferredProviders" name="PreferredProviders" type="text" is="emby-input" />
+                        <div class="fieldDescription">Comma-separated: Cvh,AniBoom,Kodik</div>
+                    </div>
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="EnableSearch" name="EnableSearch" type="checkbox" is="emby-checkbox" />
+                            <span>Enable in-channel search</span>
+                        </label>
+                    </div>
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="StrictDirectStreamOnly" name="StrictDirectStreamOnly" type="checkbox" is="emby-checkbox" />
+                            <span>Strict direct stream only (disable embed fallback)</span>
+                        </label>
+                    </div>
+                    <div>
+                        <button is="emby-button" type="submit" class="raised button-submit block emby-button">
+                            <span>Save</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <script type="text/javascript">
+            var AnimeGoConfig = {
+                pluginUniqueId: 'f85f95df-fdf9-4210-916e-e89690c6e47f'
+            };
+
+            document.querySelector('#AnimeGoConfigPage')
+                .addEventListener('pageshow', function() {
+                    Dashboard.showLoadingMsg();
+                    ApiClient.getPluginConfiguration(AnimeGoConfig.pluginUniqueId).then(function (config) {
+                        document.querySelector('#BaseUrl').value = config.BaseUrl || '';
+                        document.querySelector('#PreferredDubbing').value = config.PreferredDubbing || '';
+                        document.querySelector('#UserAgent').value = config.UserAgent || '';
+                        document.querySelector('#CacheTtlMinutes').value = config.CacheTtlMinutes || 120;
+                        document.querySelector('#StreamCacheTtlMinutes').value = config.StreamCacheTtlMinutes || 5;
+                        document.querySelector('#ResolverTimeoutSec').value = config.ResolverTimeoutSec || 20;
+                        document.querySelector('#RetryCount').value = config.RetryCount || 2;
+                        document.querySelector('#PreferredProviders').value = config.PreferredProviders || 'Cvh,AniBoom,Kodik';
+                        document.querySelector('#EnableSearch').checked = !!config.EnableSearch;
+                        document.querySelector('#StrictDirectStreamOnly').checked = config.StrictDirectStreamOnly !== false;
+                        Dashboard.hideLoadingMsg();
+                    });
+                });
+
+            document.querySelector('#AnimeGoConfigForm')
+                .addEventListener('submit', function(e) {
+                Dashboard.showLoadingMsg();
+                ApiClient.getPluginConfiguration(AnimeGoConfig.pluginUniqueId).then(function (config) {
+                    config.BaseUrl = document.querySelector('#BaseUrl').value;
+                    config.PreferredDubbing = document.querySelector('#PreferredDubbing').value;
+                    config.UserAgent = document.querySelector('#UserAgent').value;
+                    config.CacheTtlMinutes = parseInt(document.querySelector('#CacheTtlMinutes').value || '120', 10);
+                    config.StreamCacheTtlMinutes = parseInt(document.querySelector('#StreamCacheTtlMinutes').value || '5', 10);
+                    config.ResolverTimeoutSec = parseInt(document.querySelector('#ResolverTimeoutSec').value || '20', 10);
+                    config.RetryCount = parseInt(document.querySelector('#RetryCount').value || '2', 10);
+                    config.PreferredProviders = document.querySelector('#PreferredProviders').value || 'Cvh,AniBoom,Kodik';
+                    config.EnableSearch = document.querySelector('#EnableSearch').checked;
+                    config.StrictDirectStreamOnly = document.querySelector('#StrictDirectStreamOnly').checked;
+                    ApiClient.updatePluginConfiguration(AnimeGoConfig.pluginUniqueId, config).then(function (result) {
+                        Dashboard.processPluginConfigurationUpdateResult(result);
+                    });
+                });
+
+                e.preventDefault();
+                return false;
+            });
+        </script>
+    </div>
+</body>
+</html>
